@@ -9,7 +9,7 @@ and industrial automation.
 
 <br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-vaijan-dev-181717?style=for-the-badge&logo=github)](https://github.com/vaijan-dev)
+[![GitHub](https://img.shields.io/badge/GitHub-vaijan--dev-181717?style=for-the-badge&logo=github)](https://github.com/vaijan-dev)
 
 </div>
 
@@ -17,15 +17,18 @@ and industrial automation.
 
 ## 👨‍💻 About Me
 
-I'm an Instrumentation professional with a growing passion
-for software development, electronics and intelligent systems.
+I'm an aspiring engineer and developer with an
+interest in connecting the physical and digital worlds.
 
-I enjoy exploring how technology connects the physical
-and digital worlds — from industrial instrumentation
-and automation to Android applications and AI.
+Currently gaining hands-on experience in industrial
+instrumentation while exploring software development,
+electronics, PCB design and artificial intelligence.
 
-I believe in learning by building, experimenting
-and continuously improving.
+I enjoy learning through practical projects,
+experimenting with new technologies and turning
+ideas into working solutions.
+
+Always curious. Always building. Always learning.
 
 ## 🔧 Areas of Interest
 
