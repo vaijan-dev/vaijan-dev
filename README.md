@@ -9,7 +9,7 @@ and industrial automation.
 
 <br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-VaijanNotOp-181717?style=for-the-badge&logo=github)](https://github.com/VaijanNotOp)
+[![GitHub](https://img.shields.io/badge/GitHub-vaijan-dev-181717?style=for-the-badge&logo=github)](https://github.com/vaijan-dev)
 
 </div>
 
