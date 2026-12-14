@@ -68,7 +68,7 @@ Project highlights:
 
 **Technologies:** Kotlin, Android SDK, Gradle.
 
-[![Unit Converter](https://img.shields.io/badge/Download-Unit%20Converter-2EA44F?style=for-the-badge&logo=android)](https://github.com/vaijan-dev/Unit-Converter/Releases)
+[![Unit Converter](https://img.shields.io/badge/Download-Unit%20Converter-2EA44F?style=for-the-badge&logo=android)](https://github.com/vaijan-dev/Unit-Converter/releases)
 
 ---
 
