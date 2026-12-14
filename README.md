@@ -68,7 +68,7 @@ Project highlights:
 
 **Technologies:** Kotlin, Android SDK, Gradle.
 
-[![Unit Converter](https://img.shields.io/badge/View-Unit%20Converter-2EA44F?style=for-the-badge&logo=github)](https://github.com/vaijan-dev/Unit-Converter-Repo)
+[![Unit Converter](https://img.shields.io/badge/View-Unit%20Converter-2EA44F?style=for-the-badge&logo=github)](https://github.com/vaijan-dev/Unit-Converter)
 
 ---
 
@@ -138,7 +138,7 @@ Experience includes:
 
 **ITI – Instrument Mechanic**
 
-Lokmanya Bal Gangadhar Tilak Government ITI, Ratnagiri
+Government ITI, Ratnagiri
 
 - ITI Result: 93.75%
 - SSC Result: 64%
