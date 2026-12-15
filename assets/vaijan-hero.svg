@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+ width="1200" height="360" viewBox="0 0 1200 360">
+
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#080D18"/>
+    <stop offset="100%" stop-color="#111B2C"/>
+  </linearGradient>
+
+  <linearGradient id="accent">
+    <stop offset="0%" stop-color="#00E5FF"/>
+    <stop offset="100%" stop-color="#9470FF"/>
+  </linearGradient>
+
+  <pattern id="grid" width="32" height="32"
+    patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32"
+      fill="none" stroke="#8295B0" opacity=".10"/>
+  </pattern>
+</defs>
+
+<rect width="1200" height="360" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="360" rx="18" fill="url(#grid)"/>
+
+<circle cx="1030" cy="170" r="170"
+ fill="none" stroke="#00E5FF" opacity=".12"/>
+<circle cx="1030" cy="170" r="125"
+ fill="none" stroke="#9470FF" opacity=".20"/>
+<circle cx="1030" cy="170" r="80"
+ fill="none" stroke="#00E5FF" opacity=".25"/>
+
+<path d="M850 170H1200 M1030 0V360"
+ stroke="url(#accent)" opacity=".3"/>
+
+<rect x="65" y="55" width="5" height="245"
+ rx="2" fill="url(#accent)"/>
+
+<text x="100" y="115"
+ fill="#91A4BD" font-family="monospace"
+ font-size="17" letter-spacing="5">
+ DIGITAL IDENTITY / 001
+</text>
+
+<text x="96" y="205"
+ fill="#F1F5FF" font-family="sans-serif"
+ font-size="76" font-weight="700"
+ letter-spacing="-3">
+ VAiJAN
+</text>
+
+<rect x="100" y="230" width="280" height="3"
+ rx="1" fill="url(#accent)"/>
+
+<text x="100" y="272"
+ fill="#B6C4D8" font-family="monospace"
+ font-size="18" letter-spacing="2">
+ MULTIDISCIPLINARY BUILDER
+</text>
+
+<text x="100" y="310"
+ fill="#71839C" font-family="monospace"
+ font-size="13">
+ SOFTWARE  /  HARDWARE  /  ENGINEERING  /  BEYOND
+</text>
+
+<g font-family="monospace" font-size="12"
+ fill="#00E5FF" opacity=".85">
+ <text x="960" y="90">01 / CREATE</text>
+ <text x="1080" y="175">02</text>
+ <text x="960" y="265">03 / EXPLORE</text>
+</g>
+
+<circle cx="1030" cy="170" r="8" fill="#00E5FF"/>
+<circle cx="1030" cy="170" r="18"
+ fill="none" stroke="#00E5FF" opacity=".6"/>
+
+<text x="1100" y="330"
+ fill="#71839C" font-family="monospace"
+ font-size="12">V.001</text>
+
+</svg>

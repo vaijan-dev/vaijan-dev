@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="190" viewBox="0 0 500 190">
+<defs>
+<linearGradient id="g"><stop stop-color="#00E5FF"/><stop offset="1" stop-color="#9470FF"/></linearGradient>
+</defs>
+<rect width="500" height="190" rx="16" fill="#101827" stroke="#263B55"/>
+<rect width="5" height="190" rx="2" fill="url(#g)"/>
+<text x="28" y="38" fill="#00E5FF" font-size="12" font-family="monospace">PROJECT / 002</text>
+<text x="28" y="83" fill="#F1F5FF" font-size="29" font-weight="bold" font-family="sans-serif">Unit Converter</text>
+<text x="28" y="112" fill="#AABBD0" font-size="14" font-family="sans-serif">Android Utility Application</text>
+<text x="28" y="151" fill="#00E5FF" font-size="12" font-family="monospace">ANDROID  /  UTILITIES</text>
+<circle cx="420" cy="88" r="35" fill="none" stroke="url(#g)" stroke-width="2"/>
+<text x="420" y="98" fill="#F1F5FF" font-size="27" text-anchor="middle" font-family="sans-serif">↔</text>
+</svg>
