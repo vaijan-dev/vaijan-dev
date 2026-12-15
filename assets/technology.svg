@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230">
+<rect width="900" height="230" rx="16" fill="#101827" stroke="#263B55"/>
+
+<text x="35" y="38" fill="#00E5FF" font-family="monospace" font-size="13" letter-spacing="3">VAiJAN / TECHNICAL INTERESTS</text>
+
+<g font-family="monospace" font-size="15" fill="#E5EDF8">
+<rect x="35" y="65" width="180" height="52" rx="8" fill="#17263A" stroke="#28516B"/>
+<text x="125" y="96" text-anchor="middle">Kotlin / Android</text>
+
+<rect x="235" y="65" width="180" height="52" rx="8" fill="#17263A" stroke="#28516B"/>
+<text x="325" y="96" text-anchor="middle">Java / HTML</text>
+
+<rect x="435" y="65" width="180" height="52" rx="8" fill="#17263A" stroke="#28516B"/>
+<text x="525" y="96" text-anchor="middle">Electronics</text>
+
+<rect x="635" y="65" width="230" height="52" rx="8" fill="#17263A" stroke="#28516B"/>
+<text x="750" y="96" text-anchor="middle">PCB Design</text>
+
+<rect x="35" y="137" width="180" height="52" rx="8" fill="#17263A" stroke="#51447E"/>
+<text x="125" y="168" text-anchor="middle">Networking</text>
+
+<rect x="235" y="137" width="180" height="52" rx="8" fill="#17263A" stroke="#51447E"/>
+<text x="325" y="168" text-anchor="middle">Automation</text>
+
+<rect x="435" y="137" width="180" height="52" rx="8" fill="#17263A" stroke="#51447E"/>
+<text x="525" y="168" text-anchor="middle">Instrumentation</text>
+
+<rect x="635" y="137" width="230" height="52" rx="8" fill="#17263A" stroke="#51447E"/>
+<text x="750" y="168" text-anchor="middle">Exploration</text>
+</g>
+</svg>
