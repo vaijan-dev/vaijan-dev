@@ -1,8 +1,7 @@
 <div align="center">
 
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=header_image&utm_content=vaijan-dev">
+
 <img src="https://www.gitskins.com/api/section/hero?username=vaijan-dev&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F153223861%3Fu%3Da80e9ed5a921b0b5934ec4f8a22801dfc54692c6%26v%3D4" alt="Vaijan GitHub hero"/>
-</a>
 
 # Hey, I'm Vaijan 👋
 
