@@ -51,9 +51,9 @@ I don't want to limit myself to one technology or domain. There's always somethi
 ## Tools I'm practicing
 
 <p align="center">
-  <a href="https://www.gitskins.com/api/section/stack?username=vaijan-dev&theme=zen">
+  
     <img src="https://www.gitskins.com/api/section/stack?username=vaijan-dev&theme=zen" alt="Vaijan technology stack"/>
-  </a>
+ 
 </p>
 
 ### Programming & Development
