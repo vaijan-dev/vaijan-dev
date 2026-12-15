@@ -1,10 +1,14 @@
 <div align="center">
 
-<img src="assets/vaijan-hero.svg" width="100%" alt="VAiJAN"/>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=header_image&utm_content=vaijan-dev">
+<img src="https://www.gitskins.com/api/section/hero?username=vaijan-dev&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F153223861%3Fu%3Da80e9ed5a921b0b5934ec4f8a22801dfc54692c6%26v%3D4" alt="Vaijan GitHub hero"/>
+</a>
 
-### SOFTWARE · HARDWARE · ENGINEERING
+# Hey, I'm Vaijan 👋
 
-*Exploring technology. Building ideas. Learning by creating.*
+### Developer · Technology Enthusiast · Independent Builder
+
+*Exploring technology, experimenting with ideas and building things that work.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-vaijan--dev-181717?style=flat-square&logo=github)](https://github.com/vaijan-dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sagvekarvaijan)
@@ -13,101 +17,130 @@
 
 ---
 
-## About
+## About me
 
-Hey! I'm Vaijan.
+I'm interested in understanding how technology works and building practical things with it.
 
-I'm an independent developer and technology enthusiast interested in understanding how things work and turning ideas into practical projects.
+My interests span multiple areas:
 
-I enjoy exploring different areas of technology, experimenting with tools and building things from scratch.
+- 📱 Android application development.
+- 🤖 AI-powered applications and voice interaction.
+- ⚡ Electronics, PCB design and embedded systems.
+- 🌐 Computer networking and infrastructure.
+- 🏭 Industrial instrumentation and automation.
+- 💻 Software development and experimentation.
 
-My interests go beyond a single domain — from Android development and software to electronics, networking and engineering.
+I enjoy learning by building, testing, troubleshooting and improving my projects.
+
+I don't want to limit myself to one technology or domain. There's always something new to explore.
+
+---
+
+## Currently learning
+
+> Instrumentation & Automation Enthusiast | Android Developer | Building AI-powered applications | Electronics & Technology
+
+- Cisco Networking Academy.
+- Computer networking fundamentals.
+- Kotlin and Android development.
+- Python programming.
+- Linux and command-line tools.
+- Electronics and embedded systems.
+
+---
+
+## Tools I'm practicing
+
+<p align="center">
+  <a href="https://www.gitskins.com/api/section/stack?username=vaijan-dev&theme=zen">
+    <img src="https://www.gitskins.com/api/section/stack?username=vaijan-dev&theme=zen" alt="Vaijan technology stack"/>
+  </a>
+</p>
+
+### Programming & Development
+
+<p>
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+</p>
+
+### Development Tools
+
+<p>
+<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white"/>
+</p>
+
+### Other Areas of Interest
+
+- Electronics and PCB design.
+- Embedded systems.
+- Networking and infrastructure.
+- PLC, SCADA and DCS.
+- Industrial instrumentation.
+- Hardware troubleshooting.
 
 ---
 
 ## Projects
 
-<div align="center">
+### 🤖 VAi — Android AI Companion
 
-<a href="https://github.com/vaijan-dev/VAi-Releases">
-<img src="assets/projects/vai.svg" width="49%" alt="VAi"/>
-</a>
-<a href="https://github.com/vaijan-dev/Unit-Converter">
-<img src="assets/projects/unit-converter.svg" width="49%" alt="Unit Converter"/>
-</a>
+A native Android AI companion application.
 
-</div>
+- Floating companion interface.
+- Interactive character expressions.
+- Voice interaction and text-to-speech.
+- Multiple language support.
+- In-app companion experience.
+- Automatic application updates.
 
-### VAi — Android AI Companion
+**Built with:** Kotlin · Android SDK · Gradle · GitHub Actions
 
-A native Android companion application built with Kotlin.
+[![VAi Releases](https://img.shields.io/badge/VAi-Download-8A2BE2?style=for-the-badge&logo=android)](https://github.com/vaijan-dev/VAi-Releases)
 
-- Floating companion interface
-- Character expressions and interaction
-- Voice interaction and text-to-speech
-- Multilingual support
-- In-app companion experience
-- Application update system
-
-[Releases](https://github.com/vaijan-dev/VAi-Releases)
-
-### Unit Converter
+### 📱 Unit Converter
 
 A native Android utility application.
 
-- Unit conversion tools
-- Custom Android interface
-- APK building and signing
-- GitHub release management
+- Practical unit conversion.
+- Custom application interface.
+- APK building and signing.
+- GitHub release management.
 
-[Repository](https://github.com/vaijan-dev/Unit-Converter)
+**Built with:** Kotlin · Android SDK · Gradle
 
----
+[![Unit Converter](https://img.shields.io/badge/Unit_Converter-Repository-2EA44F?style=for-the-badge&logo=android)](https://github.com/vaijan-dev/Unit-Converter)
 
-## Technologies & Interests
+### ⚙️ Instrumentation and Control
 
-<div align="center">
+A repository dedicated to instrumentation and control-related learning and exploration.
 
-<img src="assets/technology.svg" width="100%" alt="Technologies and interests"/>
-
-</div>
-
-### Development
-
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
-
-### Areas I Explore
-
-- Electronics and PCB design
-- Embedded systems
-- Computer networking
-- Industrial automation
-- Instrumentation and measurement
-- Python programming
+[View Repository](https://github.com/vaijan-dev/Instrumentation-and-control)
 
 ---
 
-## Currently Exploring
+## Learning log
 
-- Cisco Networking Academy
-- Networking fundamentals and infrastructure
-- Linux and command-line tools
-- Android development with Kotlin
-- Electronics and embedded systems
+A few areas I'm actively exploring:
+
+| Area | Focus |
+|---|---|
+| Android | Kotlin and native application development |
+| Networking | Cisco networking fundamentals |
+| Programming | Python and Java |
+| Linux | Command-line tools and system fundamentals |
+| Electronics | PCB design and embedded systems |
+| Automation | Instrumentation, PLC, SCADA and DCS |
 
 ---
 
-## GitHub Activity
+## GitHub activity
 
 <div align="center">
 
@@ -117,19 +150,34 @@ A native Android utility application.
 
 </div>
 
+## Progress so far
+
+<p align="center">
+<img src="https://www.gitskins.com/api/section/stats?username=vaijan-dev&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F153223861%3Fu%3Da80e9ed5a921b0b5934ec4f8a22801dfc54692c6%26v%3D4" alt="GitHub progress statistics"/>
+</p>
+
+## Learning streak
+
+<p align="center">
+<img src="https://www.gitskins.com/api/section/heatmap?username=vaijan-dev&theme=zen" alt="GitHub contribution heatmap"/>
+</p>
+
 ---
 
 ## Connect
 
-<div align="center">
+<p align="center">
+<a href="https://github.com/vaijan-dev">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+</a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/vaijan-dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sagvekarvaijan)
+<a href="https://www.linkedin.com/in/sagvekarvaijan">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+</p>
 
+<p align="center">
+<b>VAiJAN / DIGITAL WORKSPACE</b>
 <br>
-
-**VAiJAN / DIGITAL WORKSPACE**
-
-*Explore. Experiment. Build.*
-
-</div>
+<i>Explore. Experiment. Build.</i>
+</p>
