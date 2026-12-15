@@ -1,62 +1,38 @@
 <div align="center">
 
-<img src="assets/vaijan-hero.svg" width="100%" alt="VAiJAN Digital Identity"/>
+<img src="assets/vaijan-hero.svg" width="100%" alt="VAiJAN"/>
 
-</div>
+### SOFTWARE · HARDWARE · ENGINEERING
 
-<br>
+*Exploring technology. Building ideas. Learning by creating.*
 
-<div align="center">
-
-**ENGINEERING · SOFTWARE · TECHNOLOGY · EXPLORATION**
-
-*One identity. Multiple disciplines. Unlimited directions.*
+[![GitHub](https://img.shields.io/badge/GitHub-vaijan--dev-181717?style=flat-square&logo=github)](https://github.com/vaijan-dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sagvekarvaijan)
 
 </div>
 
 ---
 
-## 01 / ABOUT
+## About
 
-Hello, I'm Vaijan.
+Hey! I'm Vaijan.
 
-I'm an aspiring multidisciplinary technologist with a background in industrial instrumentation and an interest in exploring different areas of technology.
+I'm an independent developer and technology enthusiast interested in understanding how things work and turning ideas into practical projects.
 
-My journey combines hands-on industrial experience with independent software development, electronics, hardware and computer networking.
+I enjoy exploring different areas of technology, experimenting with tools and building things from scratch.
 
-I enjoy understanding how things work, experimenting with new technologies and turning ideas into practical projects.
-
-**I don't want to limit myself to one domain. I want to keep learning, building and exploring.**
+My interests go beyond a single domain — from Android development and software to electronics, networking and engineering.
 
 ---
 
-## 02 / TECHNICAL INTERESTS
-
-<div align="center">
-
-<img src="assets/technology.svg" width="100%" alt="Technical interests"/>
-
-</div>
-
-My interests extend across:
-
-- Software development and Android applications.
-- Electronics, PCB design and embedded systems.
-- Industrial instrumentation and measurement.
-- Industrial automation, PLC, SCADA and DCS.
-- Computer networking and infrastructure.
-- Hardware troubleshooting and technical operations.
-
----
-
-## 03 / SELECTED PROJECTS
+## Projects
 
 <div align="center">
 
 <a href="https://github.com/vaijan-dev/VAi-Releases">
-<img src="assets/projects/vai.svg" width="49%" alt="VAi Android AI Companion"/>
+<img src="assets/projects/vai.svg" width="49%" alt="VAi"/>
 </a>
-<a href="https://github.com/vaijan-dev/Unit-Converter/releases">
+<a href="https://github.com/vaijan-dev/Unit-Converter">
 <img src="assets/projects/unit-converter.svg" width="49%" alt="Unit Converter"/>
 </a>
 
@@ -64,138 +40,96 @@ My interests extend across:
 
 ### VAi — Android AI Companion
 
-A native Android AI companion developed using Kotlin.
+A native Android companion application built with Kotlin.
 
-- Floating companion interface.
-- Interactive character expressions.
-- Voice interaction and text-to-speech.
-- Multiple language support.
-- In-app companion experience.
-- Automatic application updates.
+- Floating companion interface
+- Character expressions and interaction
+- Voice interaction and text-to-speech
+- Multilingual support
+- In-app companion experience
+- Application update system
 
-**Technology:** Kotlin, Android SDK, Gradle, GitHub Actions.
-
-[Source Repository](https://github.com/vaijan-dev/VAi-Android) · [Releases](https://github.com/vaijan-dev/VAi-Releases)
+[Releases](https://github.com/vaijan-dev/VAi-Releases)
 
 ### Unit Converter
 
 A native Android utility application.
 
-- Practical unit conversion.
-- Custom application interface.
-- APK building and signing.
-- GitHub release management.
+- Unit conversion tools
+- Custom Android interface
+- APK building and signing
+- GitHub release management
 
-**Technology:** Kotlin, Android SDK, Gradle.
-
-[Repository & Releases](https://github.com/vaijan-dev/Unit-Converter)
+[Repository](https://github.com/vaijan-dev/Unit-Converter)
 
 ---
 
-## 04 / PROFESSIONAL EXPERIENCE
-
-**Instrument Mechanic Apprentice**
-
-Emerson Process Management  
-December 2025 – December 2026
-
-Completed a one-year apprenticeship with practical exposure to industrial instrumentation and manufacturing operations.
-
-Experience:
-
-- Rosemount pressure transmitter production.
-- Differential pressure transmitter calibration.
-- HART communicator operation.
-- Functional testing and measurement verification.
-- Pressure and hydrostatic testing.
-- Transmitter configuration and testing.
-- Production documentation and job cards.
-- Temperature instrumentation processes.
-- Oracle, Microsoft Excel and Word operations.
-
----
-
-## 05 / EDUCATION
-
-**ITI — Instrument Mechanic**
-
-Government ITI, Ratnagiri
-
-| Qualification | Result |
-|---|---:|
-| ITI | 93.75% |
-| SSC | 64% |
-
----
-
-## 06 / TOOLS & TECHNOLOGIES
-
-**Programming and Development**
-
-<p>
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-</p>
-
-**Development Tools**
-
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"/>
-<img src="https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white"/>
-<img src="https://img.shields.io/badge/Termux-000000?style=flat-square&logo=terminal&logoColor=white"/>
-</p>
-
-**Industrial Technology**
-
-- Rosemount instrumentation.
-- HART communication.
-- Pressure measurement and calibration.
-- Industrial testing procedures.
-
----
-
-## 07 / CURRENTLY EXPLORING
-
-- Cisco Networking Academy.
-- Computer networking and infrastructure.
-- Python programming.
-- Linux and command-line tools.
-- Electronics and embedded systems.
-- Android development.
-
----
-
-## 08 / GITHUB ACTIVITY
+## Technologies & Interests
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vaijan-dev&show_icons=true&theme=transparent&hide_border=true&title_color=00E5FF&icon_color=9470FF&text_color=B6C4D8"/>
+<img src="assets/technology.svg" width="100%" alt="Technologies and interests"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaijan-dev&layout=compact&theme=transparent&hide_border=true&title_color=00E5FF&text_color=B6C4D8"/>
+</div>
+
+### Development
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+
+### Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
+
+### Areas I Explore
+
+- Electronics and PCB design
+- Embedded systems
+- Computer networking
+- Industrial automation
+- Instrumentation and measurement
+- Python programming
+
+---
+
+## Currently Exploring
+
+- Cisco Networking Academy
+- Networking fundamentals and infrastructure
+- Linux and command-line tools
+- Android development with Kotlin
+- Electronics and embedded systems
+
+---
+
+## GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=vaijan-dev&show_icons=true&theme=transparent&hide_border=true&title_color=00E5FF&icon_color=9470FF&text_color=B6C4D8"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaijan-dev&layout=compact&theme=transparent&hide_border=true&title_color=00E5FF&text_color=B6C4D8"/>
 
 </div>
 
 ---
 
-## 09 / CONNECT
+## Connect
 
 <div align="center">
 
-<a href="https://github.com/vaijan-dev">
-<img src="https://img.shields.io/badge/GitHub-vaijan--dev-181717?style=for-the-badge&logo=github"/>
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/vaijan-dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sagvekarvaijan)
 
-<a href="https://www.linkedin.com/in/sagvekarvaijan">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
+<br>
 
-<br><br>
+**VAiJAN / DIGITAL WORKSPACE**
 
-**VAiJAN / DIGITAL IDENTITY**
-
-*Explore. Experiment. Engineer.*
+*Explore. Experiment. Build.*
 
 </div>
